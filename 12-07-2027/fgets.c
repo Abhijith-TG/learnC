@@ -2,12 +2,12 @@
 
 int main()
 {
-  char name[50];
-  
-  printf("Enter your name: ");
-  fgets(name,sizeof(name),stdin);
+    char name[50];
 
-  printf("Your name is %s",name);
+    printf("Enter your name: "); 
+    fgets(name,sizeof(name),stdin);
 
- return 0;
+    printf("Your name is %s",name);
+
+    return 0;
 }
