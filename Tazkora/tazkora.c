@@ -15,8 +15,10 @@ int main()
   printf("Level : %d \n",level);
   printf("Xp : %d/%d \n\n",xp,maxXp);
 
-
+//print section
   printf("1. View Task \n2. Add Task \n3. Complete Task \n4. Delete Task \n5. Save \n6. Exit");
+
+
 
 
 
